@@ -1,30 +1,20 @@
-MediaForge AI
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-MediaForge AI is an all-in-one AI-powered media toolkit designed to simplify content creation and media management. The platform provides powerful tools for video, audio, image, and document processing through a modern and intuitive interface.
+# Run and deploy your AI Studio app
 
-Features
-Video Compression & Conversion
-AI Subtitle Generation
-Audio Enhancement & Speech-to-Text
-Background Removal
-AI Image Enhancement
-PDF Tools & OCR
-AI Summarization
-Smart File Management
-User Dashboard
-Admin Panel
-Dark & Light Mode
-Tech Stack
-Next.js
-React
-TypeScript
-Tailwind CSS
-Node.js
-Express.js
-MongoDB
-FFmpeg
-OpenAI APIs
-Cloudinary / AWS S3
-Mission
+This contains everything you need to run your app locally.
 
-To make professional-grade media processing accessible to everyone through intelligent automation and AI-powered tools.
+View your app in AI Studio: https://ai.studio/apps/56dff933-ba86-4c34-ada4-64f6ca880437
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

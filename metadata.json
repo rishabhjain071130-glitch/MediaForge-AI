@@ -1,0 +1,6 @@
+{
+  "name": "MediaForge AI",
+  "description": "One Platform. Every Media Tool You Need. AI-powered media compressor, converter, trimmer, and content orchestrator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
